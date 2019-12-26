@@ -1,0 +1,1 @@
+A checklist of basic features to implement, plus another checklist of potential bonus features
