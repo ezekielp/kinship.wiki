@@ -1,1 +1,1 @@
-Welcome to the friendfacts wiki!
+Welcome to the FriendFacts wiki. Please see the individual wiki pages (sidebar at right) for more information about the app.
