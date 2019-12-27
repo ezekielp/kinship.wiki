@@ -17,7 +17,7 @@
 * Structure and create Friends database table - **Tae**
 * Create the routes for creating and showing friend profiles and an index of a user's friend profiles - **Tae**
 * Create the front-end Redux store structure for friend profiles - **Kenel**
-* Write the CSS and React components for the homepage, the friend profile index - **Andrew** 
+* Write the CSS and React components for the homepage and friend profile index - **Andrew** 
 * Write the CSS and React components for the friend profile create and edit (form) pages and the show page - **Zeke**
 
 ### Day 3 (January 1)
