@@ -26,9 +26,9 @@
 
 ### Day 4 (January 2)
 * Add seed data - **Zeke and Kenel**
-* Implement search function for friend profiles - **Zeke**
+* Implement search function for friend profiles - **Kenel**
 * Implement web-scraping of social media sites to the extent possible - **Tae and Andrew**
-* Add ability to create custom fields for friend profiles - **Kenel**
+* Add ability to create custom fields for friend profiles - **Zeke**
 
 ### Day 5 (January 3)
 * Complete production README - **Zeke**
