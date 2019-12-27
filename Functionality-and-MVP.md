@@ -8,4 +8,6 @@
 
 ### Bonus features
 
-
+- [ ] Web-scraping of social media sites for info to populate friend profiles
+- [ ] Visualization of trends among friends (e.g., who lives where)
+- [ ] Google Maps integration to show friends' locations (where they live, where they're from)
