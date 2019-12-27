@@ -11,3 +11,4 @@
 - [ ] Web-scraping of social media sites for info to populate friend profiles
 - [ ] Visualization of trends among friends (e.g., who lives where)
 - [ ] Google Maps integration to show friends' locations (where they live, where they're from)
+- [ ] Create a React Native mobile app using our web app React code
