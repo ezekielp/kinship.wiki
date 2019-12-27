@@ -16,6 +16,6 @@ We will use React and Redux to handle our front-end UI components and state mana
 Technical challenges:
 * Structuring our front-end state given NoSQL database entries containing different sets of information fields
 
-### Web-scraping
+### Web-scraping: Nokogiri, other Ruby and/or JavaScript tools
 
 Scraping social media sites for information to pre-fill friend profiles will pose a particular challenge. We will need to research and learn how to use a scraping library, as well as study the structure of the social media sites we want to scrape, to complete this feature.
