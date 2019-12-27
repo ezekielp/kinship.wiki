@@ -7,7 +7,7 @@
 
 ### Day 1 (December 30)
 * Plan out and build core database structure - **Zeke and Tae**
-* Sketch out design and write initial code for main app pages - **Kenel and Andrew**
+* Sketch out design and write initial design code for main app pages - **Kenel and Andrew**
 * Start coding back-end user auth system - **Tae and Andrew**
 * Start coding front-end user auth system - **Kenel and Zeke**
 
