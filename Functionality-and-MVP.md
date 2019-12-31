@@ -10,6 +10,7 @@
 
 - [ ] Web-scraping of social media sites for info to populate friend profiles
 - [ ] Groups / categories for friend profiles
+- [ ] Dashboard of useful information about friends (e.g., upcoming birthdays)
 - [ ] React Native mobile version of the app
 - [ ] Visualization of trends among friends (e.g., who attended a particular university)
 - [ ] Google Maps integration to show friends' locations (where they live, where they're from)
