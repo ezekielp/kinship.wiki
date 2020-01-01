@@ -1,6 +1,6 @@
 (updated Wednesday, Jan. 1)
 
-1. Add search input to navbar or dashboard
+1. Add search input to navbar or dashboard - **Andrew**
 2. Implement capability to create custom fields for a friend profile
 3. Create categories / groups to sort friend profiles
 4. Add dashboard features (e.g., upcoming birthdays, maybe "BFF" quick links)
