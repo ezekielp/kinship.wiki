@@ -2,7 +2,7 @@
 
 |Property|Schema Type|Details|
 |-----------|---------|-------|
-|`id`|integer|required, primary key|
+|`_id`|integer|required, primary key|
 |`email`|string|required, unique|
 |`password`|string|required|
 |`createdAt`|datetime|required|
@@ -12,7 +12,7 @@
 
 |Property|Schema Type|Details|
 |-----------|---------|-------|
-|`id`|integer|required, primary key|
+|`_id`|integer|required, primary key|
 |`name`|string|required|
 |`user`|ObjectId|ref "User"|
 |`dateOfBirth`|date||
