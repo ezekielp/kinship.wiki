@@ -4,7 +4,7 @@
 * Finish rendering and styling of friend profile details on FriendShow page - **Zeke**
 * Make sure "Upcoming birthdays" feature works on FriendsSidebar - **Zeke**
 * Finish rendering and styling of friend profile details in FriendsIndexItem on FriendsIndex page - **Andrew**
-* Deploy to Heroku - **Tae and/or Andrew**
+* Deploy to Heroku - **Andrew**
 * Test the app repeatedly and refine styling as needed - **Everyone**
 * Seed friend profiles to the demo user - **Zeke (or TBD)**
 
