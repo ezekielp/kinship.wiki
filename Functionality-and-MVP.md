@@ -1,9 +1,9 @@
-- [ ] User authentication: Signup and login
-- [ ] Friend profiles with at least 10 built-in fact fields
+- [x] User authentication: Signup and login
+- [x] Friend profiles with at least 10 built-in fact fields
 - [ ] Custom fact fields for friend profiles
 - [ ] Photo upload for create/edit friend profile page
 - [ ] Home page with list of all friends and their essential info
-- [ ] Search functionality for friend profiles
+- [x] Search functionality for friend profiles
 - [ ] Production README
 
 ### Bonus features
