@@ -30,7 +30,7 @@
 |`gradSchool`|string||
 |`gradSchoolYears`|number||
 |`employmentHistory`|string||
-|`currentEmploymentStatus`|string|five options: Self-employed, Employed, Unemployed (looking for a job), Unemployed (not looking for a job), Student |
+|`currentEmploymentStatus`|string||
 |`notes`|string||
 |`createdAt`|datetime|required|
 |`updatedAt`|datetime|required|
