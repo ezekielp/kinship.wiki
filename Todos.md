@@ -2,8 +2,7 @@
 * Finish rendering and front-end logic for edit and delete buttons - **Tae**
 * Finish rendering and styling of friend profile details on FriendShow page - **Zeke**
 * Make sure "Upcoming birthdays" feature works on FriendsSidebar - **Zeke**
-* Finish rendering and styling of friend profile details in FriendsIndexItem on FriendsIndex page - **Andrew**
-* Deploy to Heroku - **Andrew**
+* Finish rendering and styling of friend profile details in FriendsIndexItem on FriendsIndex page - **Andrew and/or Zeke**
 * Test the app repeatedly and refine styling as needed - **Everyone**
 * Seed friend profiles to the demo user - **Zeke (or TBD)**
 * Come up with half-decent motto - **Zeke (or anyone else who wants to think of one!)**
