@@ -1,5 +1,4 @@
 ## For MVP
-* Finish rendering and styling of create form - **Kenel and Tae**
 * Finish rendering and front-end logic for edit and delete buttons - **Tae**
 * Finish rendering and styling of friend profile details on FriendShow page - **Zeke**
 * Make sure "Upcoming birthdays" feature works on FriendsSidebar - **Zeke**
