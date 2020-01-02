@@ -1,6 +1,6 @@
 (updated Wednesday, Jan. 1)
 
-1. Add photo upload capability to friend show page
+1. Add photo upload capability to friend show page - **Andrew**
 2. Create categories / groups to sort friend profiles - **Tae**
 3. Add dashboard features (e.g., upcoming birthdays, maybe "BFF" quick links)
 4. Implement a view-switch function for the friend profile index between "card" view and "list" view
