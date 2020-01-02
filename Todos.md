@@ -7,6 +7,7 @@
 * Deploy to Heroku - **Andrew**
 * Test the app repeatedly and refine styling as needed - **Everyone**
 * Seed friend profiles to the demo user - **Zeke (or TBD)**
+* Come up with half-decent motto - **Zeke (or anyone else who wants to think of one!)**
 
 ## Bonus 
 * Create categories / groups to sort friend profiles
