@@ -1,4 +1,5 @@
 * Add a "loading" component for each FriendIndexItem
+* Add a `ScrollToTop` component on the FriendShow page
 * Create categories / groups to sort friend profiles
 * Add more dashboard features
     * "BFF" quick links, either determined by an LRU cache or by marking "favorites"
