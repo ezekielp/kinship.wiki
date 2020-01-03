@@ -15,7 +15,7 @@
 |`_id`|integer|required, primary key|
 |`name`|string|required|
 |`user`|ObjectId|ref "User"|
-|`categories`|ObjectId|ref "User"|
+|`categories`|Array|array of subdocuments (categories)|
 |`dateOfBirth`|date||
 |`children`|array||
 |`siblings`|array||
