@@ -15,6 +15,7 @@
 |`_id`|integer|required, primary key|
 |`name`|string|required|
 |`user`|ObjectId|ref "User"|
+|`categories`|ObjectId|ref "User"|
 |`dateOfBirth`|date||
 |`children`|array||
 |`siblings`|array||
@@ -32,5 +33,15 @@
 |`employmentHistory`|string||
 |`currentEmploymentStatus`|string||
 |`notes`|string||
+|`createdAt`|datetime|required|
+|`updatedAt`|datetime|required|
+
+## `categories`
+
+|Property|Schema Type|Details|
+|-----------|---------|-------|
+|`_id`|integer|required, primary key|
+|`title`|string|required, unique|
+|`user`|ObjectId|optional, ref "User"|
 |`createdAt`|datetime|required|
 |`updatedAt`|datetime|required|
