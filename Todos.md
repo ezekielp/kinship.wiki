@@ -1,6 +1,6 @@
 ### NEED TO DO FOR JOB SEARCH
 * Add "loading" components for the FriendsIndex page - **Zeke**
-* Add and 'add friend' button at the top to avoid having to scroll to the bottom - **Zeke**
+* Add 'Add Friend' button to the top of FriendsIndex page to avoid having to scroll to the bottom - **Zeke**
 * Pressing enter in the search input should do something - **Andrew**
 * Add message for when search returns no results - **Andrew**
 * Come up with a half-decent tagline - **Zeke**
