@@ -1,8 +1,6 @@
 ### NEED TO DO FOR JOB SEARCH
-* Add "loading" components for the FriendsIndex page - **Zeke**
 * Add 'Add Friend' button to the top of FriendsIndex page to avoid having to scroll to the bottom - **Zeke**
 * Pressing enter in the search input should do something - **Andrew**
-* Add message for when search returns no results - **Andrew**
 * Come up with a half-decent tagline - **Zeke**
 * Style the tag line on the splash page to make it pop more (e.g. add text color) - **Andrew (after Zeke creates a new tagline)**
 * Add footer to home page to make scrolling to the bottom less jarring - **Kenel**
