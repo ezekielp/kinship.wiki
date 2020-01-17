@@ -5,7 +5,6 @@
 * Style the tag line on the splash page to make it pop more (e.g. add text color) - **Andrew (after Zeke creates a new tagline)**
 * Add footer to home page to make scrolling to the bottom less jarring - **Kenel**
 * Add an "About" modal linked from the footer with links to each team member's Github, etc. - **Kenel**
-* Make sure the "Upcoming birthdays" sidebar feature isn't showing past birthdays - **Tae**
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
 * Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal
