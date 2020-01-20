@@ -1,5 +1,4 @@
 ### NEED TO DO FOR JOB SEARCH
-* Add 'Add Friend' button to the top of FriendsIndex page to avoid having to scroll to the bottom - **Zeke**
 * Come up with a half-decent tagline - **Zeke**
 * Style the tag line on the splash page to make it pop more (e.g. add text color) - **Andrew (after Zeke creates a new tagline)**
 * Make sure footer doesn't disappear on Search Results page
