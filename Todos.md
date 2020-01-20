@@ -1,5 +1,4 @@
 ### NEED TO DO BEFORE STARTING JOB SEARCH
-* Eliminate the modal bug - **Andrew??**
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
 * Overhaul the CSS layout of the app (figure out how to properly do the fixed-position navbar on the left)
