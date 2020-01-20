@@ -1,6 +1,4 @@
 ### NEED TO DO FOR JOB SEARCH
-* Come up with a half-decent tagline - **Zeke**
-* Style the tag line on the splash page to make it pop more (e.g. add text color) - **Andrew (after Zeke creates a new tagline)**
 * Make sure footer doesn't disappear on Search Results page
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
