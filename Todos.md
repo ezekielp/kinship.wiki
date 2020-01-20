@@ -2,6 +2,7 @@
 * Make sure footer doesn't disappear on Search Results page
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
+* Eliminate background flashing effect when clicking a session form button on splash page
 * Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal
 * Add Moment.js date parsing library
 * Create categories / groups to sort friend profiles
