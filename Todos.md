@@ -2,7 +2,6 @@
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
 * Overhaul the CSS layout of the app (figure out how to properly do the fixed-position navbar on the left)
-* Eliminate background flashing effect when clicking a session form button on splash page
 * Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal
 * Add Moment.js date parsing library
 * Create categories / groups to sort friend profiles
