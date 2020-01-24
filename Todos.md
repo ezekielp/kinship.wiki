@@ -1,4 +1,8 @@
 ### NEED TO DO BEFORE STARTING JOB SEARCH
+* Fix the alignment of the text on the cards on the FriendsIndex page - **Zeke**
+* Make sure the "click for more details" hover effect on the cards is working properly - **Tae or Andrew**
+* Create a separate link in the footer that says "Our team" with the team names and links from the current "About Kinship" modal (I think we can leave the team info in the "About" model, too — Anna just thought it wasn't obvious where to click to find the team info) - **Kenel**
+* Seed the demo user page with enough people to always have the "Upcoming birthdays" sidebar filled with at least three (?) people - **Anyone who has time/inclination**
 
 ### WOULD BE NICE TO HAVE AT SOME POINT
 * Overhaul the CSS layout of the app (figure out how to properly do the fixed-position navbar on the left)
