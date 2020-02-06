@@ -1,8 +1,3 @@
-### NEED TO DO BEFORE STARTING JOB SEARCH
-* Fix the alignment of the text on the cards on the FriendsIndex page - **Zeke**
-* Seed the demo user page with enough people to always have the "Upcoming birthdays" sidebar filled with at least three (?) people - **Tae volunteered**
-
-### WOULD BE NICE TO HAVE AT SOME POINT
 * Overhaul the CSS layout of the app (figure out how to properly do the fixed-position navbar on the left)
 * Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal
 * Add Moment.js date parsing library
