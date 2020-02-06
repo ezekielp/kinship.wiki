@@ -1,9 +1,14 @@
+## In progress (more or less)
+
+* Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal - **Zeke**
+* React Native mobile version of the app - **Andrew**
+
+## To do eventually
+
 * Overhaul the CSS layout of the app (figure out how to properly do the fixed-position navbar on the left)
-* Change the "Add Field" UI for friend profiles to be on the FriendShow page instead of in the modal
 * Add Moment.js date parsing library
 * Create categories / groups to sort friend profiles
 * Add photo upload capability to friend show page
-* React Native mobile version of the app
 * Add more dashboard features
     * "BFF" quick links, either determined by an LRU cache or by marking "favorites"
     * Number of profiles in each category
